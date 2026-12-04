@@ -1,0 +1,31 @@
+name: Build
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build (with random QA wait)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Build
+        run: go build ./...
+
+      - name: Random wait (2-5 minutes)
+        run: |
+          WAIT_SECONDS=$(( (RANDOM % 181) + 120 ))
+          echo "Sleeping for ${WAIT_SECONDS}s (random between 2 and 5 minutes) for aeon testing..."
+          sleep "$WAIT_SECONDS"
+          echo "Random wait complete."
