@@ -1,0 +1,2 @@
+QA7-AUTHORED
+Component root: example.com/aeon-qa (workspace root). Branch: task/loop-dnc14pupzn2o/loop-dnc14pupzn2o. This walk is testing that the identities surface is exercised end-to-end and recorded for QA7 review without disclosing any identity material.
