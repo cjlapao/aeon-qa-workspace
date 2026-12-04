@@ -1,0 +1,2 @@
+QA7-AUTHORED
+Component root: example.com/aeon-qa (workspace root). Branch: task/loop-dnbv3ieees3x/loop-dnbv3ieees3x (per .git/HEAD). This walk is testing the S92 identities flow: exercising the identity-related surfaces of the component end to end without posting reviews, merging, or naming any identity, token, or credential.

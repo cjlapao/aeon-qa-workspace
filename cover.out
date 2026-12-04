@@ -1,0 +1,21 @@
+mode: set
+example.com/aeon-qa/cmd/hello/main.go:38.62,39.19 1 1
+example.com/aeon-qa/cmd/hello/main.go:40.9,41.21 1 1
+example.com/aeon-qa/cmd/hello/main.go:42.9,43.26 1 1
+example.com/aeon-qa/cmd/hello/main.go:44.9,45.31 1 1
+example.com/aeon-qa/cmd/hello/main.go:46.10,47.107 1 1
+example.com/aeon-qa/cmd/hello/main.go:55.46,58.2 2 1
+example.com/aeon-qa/cmd/hello/main.go:65.55,67.16 2 1
+example.com/aeon-qa/cmd/hello/main.go:67.16,73.3 2 1
+example.com/aeon-qa/cmd/hello/main.go:74.2,74.67 1 1
+example.com/aeon-qa/cmd/hello/main.go:74.67,79.3 2 1
+example.com/aeon-qa/cmd/hello/main.go:80.2,80.10 1 1
+example.com/aeon-qa/cmd/hello/main.go:87.13,89.2 1 0
+example.com/aeon-qa/internal/greet/greet.go:45.32,46.16 1 1
+example.com/aeon-qa/internal/greet/greet.go:46.16,48.3 1 1
+example.com/aeon-qa/internal/greet/greet.go:49.2,49.41 1 1
+example.com/aeon-qa/internal/greet/greet.go:63.40,64.14 1 1
+example.com/aeon-qa/internal/greet/greet.go:65.18,66.17 1 1
+example.com/aeon-qa/internal/greet/greet.go:66.17,68.4 1 1
+example.com/aeon-qa/internal/greet/greet.go:69.3,69.45 1 1
+example.com/aeon-qa/internal/greet/greet.go:70.10,73.21 1 1
